@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "donut-double-pay",
+  "version": "${version}",
+  "name": "Donut Double Pay",
+  "description": "Makes DonutSMP payment messages clickable to suggest paying back double.",
+  "authors": [
+    "Codex"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "donut-double-pay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
